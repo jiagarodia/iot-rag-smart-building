@@ -1,0 +1,3 @@
+Building HVAC System Specs:
+- AC power capacity: 5 tons
+- Recommended operating temp: 22-26°C
